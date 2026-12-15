@@ -8,12 +8,12 @@ import me.shedaniel.autoconfig.annotation.ConfigEntry;
 public class ModConfigData implements ConfigData, ModConfig {
     public float HudScale = ModConfigDefaults.HudScale;
     public boolean showCoords = ModConfigDefaults.showCoords;
-    public boolean showFullInfo = ModConfigDefaults.showFullInfo;
     public boolean showFractionalCoords = ModConfigDefaults.showFractionalCoords;
+    public boolean showFullInfo = ModConfigDefaults.showFullInfo;
     public boolean showFacing = ModConfigDefaults.showFacing;
     public boolean showBiome = ModConfigDefaults.showBiome;
     public boolean showFPS = ModConfigDefaults.showFPS;
-    @ConfigEntry.ColorPicker
+    @ConfigEntry.ColorPicker(allowAlpha = true)
     public int textColor = ModConfigDefaults.textColor;
     @ConfigEntry.ColorPicker(allowAlpha = true)
     public int backgroundColor = ModConfigDefaults.backgroundColor;
